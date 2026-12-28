@@ -16,9 +16,6 @@
       .image {
           image-rendering: pixelated;
         }
-      .column {
-          padding: 80px;
-        }
       .invert:hover {
           filter: invert(100%);
         }
@@ -34,14 +31,22 @@
   <br>
   It's swell to have you here with us. Why not meet us and get to know us more? We don't bite.
   <br>
-  <div class="column">
-    <a href="Orion">
-        <img class=invert src="images/1.png">
-    </a>
-    <img class=invert src="images/2.png">
-    <img class=invert src="images/3.png">
-    <img class=invert src="images/house.png">
-  </div>
+  <table>
+    <tr>
+        <td><a href="Orion">
+            <img class=invert src="images/1.png">
+        </a></td>
+    </tr>
+    <tr>
+        <td><img class=invert src="images/2.png"></td>
+    </tr>
+    <tr>
+        <td><img class=invert src="images/3.png"></td>
+    </tr>
+    <tr>
+        <td><<img class=invert src="images/house.png"></td>
+    </tr>
+  </table>
   <br>
   <p>The sun falls and the world turns.</p>
   <br>
